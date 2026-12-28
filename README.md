@@ -2,7 +2,7 @@
 
 An interactive executive BI dashboard built with **Streamlit** for analyzing e-commerce transaction data—covering revenue quality, monthly customer retention cohorts, RFM customer segmentation, revenue leakage, and dataset auditing.
 
-[![Live Dashboard](https://img.shields.io/badge/Streamlit_Cloud-Live_Dashboard-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://ecommerce-rfm-cohort-intelligencealchemistdigitalsolution-a6qu.streamlit.app/)
+**Live Dashboard:** https://ecommerce-rfm-cohort-intelligencealchemistdigitalsolution-a6qu.streamlit.app/
 
 ---
 
